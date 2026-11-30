@@ -5,69 +5,69 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-11-29T11:53:32Z",
+  "updated": "2026-11-30T13:35:43Z",
   "videos": [
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1154,
+      "views": 1161,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 44,
+      "views": 86,
       "short": false
     },
     {
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1233,
+      "views": 1243,
       "short": true
     },
     {
       "id": "mqLNYZCoqm0",
       "title": "PINN Explained: A Neural Network That Obeys Newton's Laws",
       "published": "2026-11-26T11:37:03+00:00",
-      "views": 22,
+      "views": 24,
       "short": false
     },
     {
       "id": "9l3MJCeZi9s",
       "title": "The $1,000,000 Spiral: Riemann Hypothesis in 40 Seconds #RiemannHypothesis #Math #manim",
       "published": "2026-11-25T06:03:01+00:00",
-      "views": 620,
+      "views": 624,
       "short": true
     },
     {
       "id": "pLxAZJfbKBk",
       "title": "Riemann Hypothesis: Why a Million-Dollar Line Controls the Primes",
       "published": "2026-11-25T05:59:40+00:00",
-      "views": 36,
+      "views": 38,
       "short": false
     },
     {
       "id": "1rXZo6l7PLU",
       "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
       "published": "2026-11-23T11:12:55+00:00",
-      "views": 162,
+      "views": 163,
       "short": false
     },
     {
       "id": "GyWR0cLjyJM",
       "title": "Fourier Series: Spinning Circles Can Draw Anything",
       "published": "2026-11-23T07:34:29+00:00",
-      "views": 306,
+      "views": 308,
       "short": true
     },
     {
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1476,
+      "views": 1486,
       "short": true
     },
     {
@@ -81,7 +81,7 @@
       "id": "mmvMDFCyX78",
       "title": "ESP32-S3 MicroPython: SH1106 OLED Display + Built-in NeoPixel RGB LED",
       "published": "2025-12-26T17:54:18+00:00",
-      "views": 919,
+      "views": 923,
       "short": false
     },
     {
