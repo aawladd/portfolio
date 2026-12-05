@@ -5,48 +5,48 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-04T04:13:33Z",
+  "updated": "2026-12-05T11:54:23Z",
   "videos": [
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1206,
+      "views": 1211,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 116,
+      "views": 122,
       "short": false
     },
     {
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1267,
+      "views": 1268,
       "short": true
     },
     {
       "id": "mqLNYZCoqm0",
       "title": "PINN Explained: A Neural Network That Obeys Newton's Laws",
       "published": "2026-11-26T11:37:03+00:00",
-      "views": 27,
+      "views": 28,
       "short": false
     },
     {
       "id": "9l3MJCeZi9s",
       "title": "The $1,000,000 Spiral: Riemann Hypothesis in 40 Seconds #RiemannHypothesis #Math #manim",
       "published": "2026-11-25T06:03:01+00:00",
-      "views": 646,
+      "views": 650,
       "short": true
     },
     {
       "id": "pLxAZJfbKBk",
       "title": "Riemann Hypothesis: Why a Million-Dollar Line Controls the Primes",
       "published": "2026-11-25T05:59:40+00:00",
-      "views": 38,
+      "views": 39,
       "short": false
     },
     {
@@ -67,35 +67,35 @@
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1512,
+      "views": 1514,
       "short": true
     },
     {
       "id": "F0VfLNBV1bw",
       "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
       "published": "2025-12-27T12:59:32+00:00",
-      "views": 1388,
+      "views": 1391,
       "short": true
     },
     {
       "id": "mmvMDFCyX78",
       "title": "ESP32-S3 MicroPython: SH1106 OLED Display + Built-in NeoPixel RGB LED",
       "published": "2025-12-26T17:54:18+00:00",
-      "views": 931,
+      "views": 935,
       "short": false
     },
     {
       "id": "We1L70SoRN8",
       "title": "On/Off Switch vs Push Button Demo",
       "published": "2025-12-24T20:11:59+00:00",
-      "views": 87,
+      "views": 88,
       "short": false
     },
     {
       "id": "KkdVi_HYdl0",
       "title": "Mass-Spring-Damper Model Simulation Using Manim.",
       "published": "2024-12-13T15:29:31+00:00",
-      "views": 708,
+      "views": 709,
       "short": false
     },
     {
@@ -109,7 +109,7 @@
       "id": "XX4TB2dxLyY",
       "title": "Heat Transfer in Fluid Simulation with COMSOL.[Bangla]",
       "published": "2023-09-29T18:37:54+00:00",
-      "views": 2791,
+      "views": 2796,
       "short": false
     }
   ]
