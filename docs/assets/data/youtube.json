@@ -5,41 +5,41 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-10T18:05:26Z",
+  "updated": "2026-12-11T19:29:38Z",
   "videos": [
     {
       "id": "N2NhMsVltU0",
       "title": "Will My Café Survive? Ask an Eigenvector #shorts",
       "published": "2026-12-08T05:58:11+00:00",
-      "views": 102,
+      "views": 104,
       "short": true
     },
     {
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 219,
+      "views": 249,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1229,
+      "views": 1232,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 137,
+      "views": 142,
       "short": false
     },
     {
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1281,
+      "views": 1282,
       "short": true
     },
     {
@@ -53,7 +53,7 @@
       "id": "9l3MJCeZi9s",
       "title": "The $1,000,000 Spiral: Riemann Hypothesis in 40 Seconds #RiemannHypothesis #Math #manim",
       "published": "2026-11-25T06:03:01+00:00",
-      "views": 659,
+      "views": 663,
       "short": true
     },
     {
@@ -67,7 +67,7 @@
       "id": "1rXZo6l7PLU",
       "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
       "published": "2026-11-23T11:12:55+00:00",
-      "views": 170,
+      "views": 172,
       "short": false
     },
     {
@@ -81,21 +81,21 @@
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1538,
+      "views": 1541,
       "short": true
     },
     {
       "id": "F0VfLNBV1bw",
       "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
       "published": "2025-12-27T12:59:32+00:00",
-      "views": 1396,
+      "views": 1398,
       "short": true
     },
     {
       "id": "mmvMDFCyX78",
       "title": "ESP32-S3 MicroPython: SH1106 OLED Display + Built-in NeoPixel RGB LED",
       "published": "2025-12-26T17:54:18+00:00",
-      "views": 939,
+      "views": 942,
       "short": false
     },
     {
