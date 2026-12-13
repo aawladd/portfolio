@@ -5,34 +5,41 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-12T18:07:13Z",
+  "updated": "2026-12-13T17:35:53Z",
   "videos": [
+    {
+      "id": "Z0G9hvufb5g",
+      "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
+      "published": "2026-12-13T14:00:17+00:00",
+      "views": 3,
+      "short": false
+    },
     {
       "id": "N2NhMsVltU0",
       "title": "Will My Café Survive? Ask an Eigenvector #shorts",
       "published": "2026-12-08T05:58:11+00:00",
-      "views": 104,
+      "views": 105,
       "short": true
     },
     {
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 249,
+      "views": 251,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1234,
+      "views": 1239,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 151,
+      "views": 155,
       "short": false
     },
     {
@@ -46,7 +53,7 @@
       "id": "mqLNYZCoqm0",
       "title": "PINN Explained: A Neural Network That Obeys Newton's Laws",
       "published": "2026-11-26T11:37:03+00:00",
-      "views": 34,
+      "views": 35,
       "short": false
     },
     {
@@ -67,7 +74,7 @@
       "id": "1rXZo6l7PLU",
       "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
       "published": "2026-11-23T11:12:55+00:00",
-      "views": 172,
+      "views": 173,
       "short": false
     },
     {
@@ -81,14 +88,14 @@
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1545,
+      "views": 1550,
       "short": true
     },
     {
       "id": "F0VfLNBV1bw",
       "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
       "published": "2025-12-27T12:59:32+00:00",
-      "views": 1400,
+      "views": 1401,
       "short": true
     },
     {
@@ -103,13 +110,6 @@
       "title": "On/Off Switch vs Push Button Demo",
       "published": "2025-12-24T20:11:59+00:00",
       "views": 88,
-      "short": false
-    },
-    {
-      "id": "KkdVi_HYdl0",
-      "title": "Mass-Spring-Damper Model Simulation Using Manim.",
-      "published": "2024-12-13T15:29:31+00:00",
-      "views": 712,
       "short": false
     }
   ]
