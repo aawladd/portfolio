@@ -5,13 +5,13 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-13T17:35:53Z",
+  "updated": "2026-12-14T19:08:43Z",
   "videos": [
     {
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 3,
+      "views": 40,
       "short": false
     },
     {
@@ -25,42 +25,42 @@
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 251,
+      "views": 252,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1239,
+      "views": 1241,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 155,
+      "views": 158,
       "short": false
     },
     {
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1283,
+      "views": 1284,
       "short": true
     },
     {
       "id": "mqLNYZCoqm0",
       "title": "PINN Explained: A Neural Network That Obeys Newton's Laws",
       "published": "2026-11-26T11:37:03+00:00",
-      "views": 35,
+      "views": 36,
       "short": false
     },
     {
       "id": "9l3MJCeZi9s",
       "title": "The $1,000,000 Spiral: Riemann Hypothesis in 40 Seconds #RiemannHypothesis #Math #manim",
       "published": "2026-11-25T06:03:01+00:00",
-      "views": 664,
+      "views": 665,
       "short": true
     },
     {
@@ -102,7 +102,7 @@
       "id": "mmvMDFCyX78",
       "title": "ESP32-S3 MicroPython: SH1106 OLED Display + Built-in NeoPixel RGB LED",
       "published": "2025-12-26T17:54:18+00:00",
-      "views": 944,
+      "views": 946,
       "short": false
     },
     {
