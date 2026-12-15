@@ -5,13 +5,13 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-14T19:08:43Z",
+  "updated": "2026-12-15T23:00:48Z",
   "videos": [
     {
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 40,
+      "views": 63,
       "short": false
     },
     {
@@ -25,35 +25,35 @@
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 252,
+      "views": 254,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1241,
+      "views": 1245,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 158,
+      "views": 162,
       "short": false
     },
     {
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1284,
+      "views": 1285,
       "short": true
     },
     {
       "id": "mqLNYZCoqm0",
       "title": "PINN Explained: A Neural Network That Obeys Newton's Laws",
       "published": "2026-11-26T11:37:03+00:00",
-      "views": 36,
+      "views": 37,
       "short": false
     },
     {
@@ -81,21 +81,21 @@
       "id": "GyWR0cLjyJM",
       "title": "Fourier Series: Spinning Circles Can Draw Anything",
       "published": "2026-11-23T07:34:29+00:00",
-      "views": 311,
+      "views": 312,
       "short": true
     },
     {
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1550,
+      "views": 1555,
       "short": true
     },
     {
       "id": "F0VfLNBV1bw",
       "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
       "published": "2025-12-27T12:59:32+00:00",
-      "views": 1401,
+      "views": 1402,
       "short": true
     },
     {
