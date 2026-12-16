@@ -5,13 +5,13 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-15T23:00:48Z",
+  "updated": "2026-12-16T14:19:51Z",
   "videos": [
     {
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 63,
+      "views": 74,
       "short": false
     },
     {
@@ -60,7 +60,7 @@
       "id": "9l3MJCeZi9s",
       "title": "The $1,000,000 Spiral: Riemann Hypothesis in 40 Seconds #RiemannHypothesis #Math #manim",
       "published": "2026-11-25T06:03:01+00:00",
-      "views": 665,
+      "views": 666,
       "short": true
     },
     {
@@ -95,7 +95,7 @@
       "id": "F0VfLNBV1bw",
       "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
       "published": "2025-12-27T12:59:32+00:00",
-      "views": 1402,
+      "views": 1403,
       "short": true
     },
     {
