@@ -5,13 +5,13 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-16T14:19:51Z",
+  "updated": "2026-12-17T09:45:58Z",
   "videos": [
     {
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 74,
+      "views": 86,
       "short": false
     },
     {
@@ -32,14 +32,14 @@
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1245,
+      "views": 1248,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 162,
+      "views": 163,
       "short": false
     },
     {
@@ -74,7 +74,7 @@
       "id": "1rXZo6l7PLU",
       "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
       "published": "2026-11-23T11:12:55+00:00",
-      "views": 173,
+      "views": 174,
       "short": false
     },
     {
@@ -88,14 +88,14 @@
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1555,
+      "views": 1556,
       "short": true
     },
     {
       "id": "F0VfLNBV1bw",
       "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
       "published": "2025-12-27T12:59:32+00:00",
-      "views": 1403,
+      "views": 1406,
       "short": true
     },
     {
