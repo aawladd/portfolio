@@ -5,41 +5,48 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-17T09:45:58Z",
+  "updated": "2026-12-18T09:32:36Z",
   "videos": [
+    {
+      "id": "RVC4nrqz0bs",
+      "title": "This air moves with NO fan 🤯 #physics",
+      "published": "2026-12-17T16:02:21+00:00",
+      "views": 890,
+      "short": true
+    },
     {
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 86,
+      "views": 91,
       "short": false
     },
     {
       "id": "N2NhMsVltU0",
       "title": "Will My Café Survive? Ask an Eigenvector #shorts",
       "published": "2026-12-08T05:58:11+00:00",
-      "views": 105,
+      "views": 106,
       "short": true
     },
     {
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 254,
+      "views": 259,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1248,
+      "views": 1252,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 163,
+      "views": 164,
       "short": false
     },
     {
@@ -81,14 +88,14 @@
       "id": "GyWR0cLjyJM",
       "title": "Fourier Series: Spinning Circles Can Draw Anything",
       "published": "2026-11-23T07:34:29+00:00",
-      "views": 312,
+      "views": 313,
       "short": true
     },
     {
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1556,
+      "views": 1563,
       "short": true
     },
     {
@@ -102,14 +109,7 @@
       "id": "mmvMDFCyX78",
       "title": "ESP32-S3 MicroPython: SH1106 OLED Display + Built-in NeoPixel RGB LED",
       "published": "2025-12-26T17:54:18+00:00",
-      "views": 946,
-      "short": false
-    },
-    {
-      "id": "We1L70SoRN8",
-      "title": "On/Off Switch vs Push Button Demo",
-      "published": "2025-12-24T20:11:59+00:00",
-      "views": 88,
+      "views": 948,
       "short": false
     }
   ]
