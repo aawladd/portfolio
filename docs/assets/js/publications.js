@@ -5,6 +5,7 @@
     { key: "journal", label: "Journal Articles", prefix: "J", published: true },
     { key: "conference", label: "Conference Proceedings", prefix: "C", published: true },
     { key: "chapter", label: "Book Chapters", prefix: "B", published: true },
+    { key: "presentation", label: "Conference Presentations", prefix: "T", published: false },
     { key: "review", label: "Manuscripts Under Review", prefix: "U", published: false },
     { key: "preprint", label: "Preprints", prefix: "P", published: false },
   ];
@@ -35,6 +36,7 @@
 
   function linksHTML(p) {
     const out = [];
+    if (p.award) out.push(`<span class="badge badge-award">${esc(p.award)}</span>`);
     if (p.doi) out.push(`<a class="badge" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>`);
     if (p.url) out.push(`<a class="badge" href="${esc(p.url)}" target="_blank" rel="noopener">${/\.pdf($|\?)/i.test(p.url) ? "PDF" : "Link"}</a>`);
     if (p.note) out.push(`<span class="badge">${esc(p.note)}</span>`);
@@ -56,6 +58,7 @@
     let where;
     if (p.type === "review") where = p.venue ? `Submitted to ${venue}.` : "Under review.";
     else if (p.type === "conference" || p.type === "chapter") where = `In ${venue}${details}.`;
+    else if (p.type === "presentation") where = `${esc(p.talk || "Oral presentation")} at ${venue}${details}.`;
     else where = p.venue ? `${venue}${details}.` : "";
     return `${authors}${year} ${title} ${where}${linksHTML(p)}`;
   }
@@ -79,6 +82,7 @@
     if (j) parts.push(plural(j, "journal article", "journal articles") + (firstAuthor ? ` (${firstAuthor} first-author)` : ""));
     if (count("conference")) parts.push(plural(count("conference"), "conference paper", "conference papers"));
     if (count("chapter")) parts.push(plural(count("chapter"), "book chapter", "book chapters"));
+    if (count("presentation")) parts.push(plural(count("presentation"), "conference presentation", "conference presentations"));
     if (count("review")) parts.push(plural(count("review"), "manuscript under review", "manuscripts under review"));
     if (count("preprint")) parts.push(plural(count("preprint"), "preprint", "preprints"));
     return parts.join(" · ");

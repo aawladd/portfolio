@@ -48,6 +48,20 @@
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=klpg31MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=klpg31MAAAAJ:u5HHmVD_uO8C"
     },
     {
+      "id": "triangular-obstacle-wavy-cavity-low-pr",
+      "type": "conference",
+      "authors": "Hossain, M. A., Hossain, M. S., Uddin, M., Mahfuz, M., Imran, M. M. H., & Adnan, M. I.",
+      "corresponding": false,
+      "year": "2026",
+      "title": "Effect of triangular-obstacle aspect ratio on low-Prandtl-number natural convection in a wavy-bottom cavity",
+      "venue": "10th BSME International Conference on Thermo-Fluid Engineering (BSME ICTFE 2026)",
+      "details": "BUET, Dhaka, Bangladesh, 19–21 December 2026. Book of Abstracts, Paper ID 258, p. 61",
+      "doi": "",
+      "url": "",
+      "note": "",
+      "citations": 0
+    },
+    {
       "id": "piecewise-nn-lorenz",
       "type": "conference",
       "authors": "Hossain, M. A., Ahmed, N., Babu, M. A., Ahmmed, M. M., Rahman, M. M., & Mahmud, M.",
@@ -61,6 +75,21 @@
       "note": "",
       "citations": 0,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=klpg31MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=klpg31MAAAAJ:d1gkVwhDpl0C"
+    },
+    {
+      "id": "cecp-pinn-corner-heat-flux",
+      "type": "presentation",
+      "authors": "Hossain, M. A., Uddin, M., Mostafa, G., & Hossain, M. S.",
+      "corresponding": false,
+      "year": "2026",
+      "title": "Corner-enriched and conservation-constrained physics-informed neural networks for accurate heat-flux prediction in two-dimensional convection",
+      "venue": "A F Mujibur Rahman–Bangladesh Mathematical Society 4th National Mathematics Conference 2026",
+      "details": "Mawlana Bhashani Science and Technology University, Tangail, Bangladesh, December 2026. Abstract P-120, p. 80",
+      "doi": "",
+      "url": "",
+      "note": "",
+      "award": "Best Oral Presenter Award",
+      "citations": 0
     },
     {
       "id": "morphcal-ecg",

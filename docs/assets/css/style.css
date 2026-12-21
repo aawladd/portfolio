@@ -139,6 +139,7 @@ section h2 + h3 { margin-top: 0; }
 }
 a.badge { color: var(--accent); border-color: #c5d6d4; }
 a.badge:hover { background: var(--accent-soft); text-decoration: none; }
+.badge-award { color: var(--gold); border-color: #e3cfa9; background: #fbf5ea; }
 .pub-list li:target { background: var(--accent-soft); outline: 6px solid var(--accent-soft); }
 
 .recent-pubs { list-style: none; padding: 0; }

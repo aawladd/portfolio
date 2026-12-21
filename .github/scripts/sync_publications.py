@@ -25,7 +25,7 @@ SCHOLAR_ID = "klpg31MAAAAJ"
 ORCID_ID = "0009-0008-6017-0948"
 PATH = os.path.join(os.path.dirname(__file__), "..", "..", "docs", "assets", "data", "publications.json")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
-TYPE_ORDER = ["journal", "conference", "chapter", "review", "preprint"]
+TYPE_ORDER = ["journal", "conference", "chapter", "presentation", "review", "preprint"]
 TYPE_MAP = {
     "journal-article": "journal", "proceedings-article": "conference", "conference-paper": "conference",
     "book-chapter": "chapter", "posted-content": "preprint", "preprint": "preprint",
