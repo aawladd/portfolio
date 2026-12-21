@@ -48,20 +48,6 @@
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=klpg31MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=klpg31MAAAAJ:u5HHmVD_uO8C"
     },
     {
-      "id": "triangular-obstacle-wavy-cavity-low-pr",
-      "type": "conference",
-      "authors": "Hossain, M. A., Hossain, M. S., Uddin, M., Mahfuz, M., Imran, M. M. H., & Adnan, M. I.",
-      "corresponding": false,
-      "year": "2026",
-      "title": "Effect of triangular-obstacle aspect ratio on low-Prandtl-number natural convection in a wavy-bottom cavity",
-      "venue": "10th BSME International Conference on Thermo-Fluid Engineering (BSME ICTFE 2026)",
-      "details": "BUET, Dhaka, Bangladesh, 19–21 December 2026. Book of Abstracts, Paper ID 258, p. 61",
-      "doi": "",
-      "url": "",
-      "note": "",
-      "citations": 0
-    },
-    {
       "id": "piecewise-nn-lorenz",
       "type": "conference",
       "authors": "Hossain, M. A., Ahmed, N., Babu, M. A., Ahmmed, M. M., Rahman, M. M., & Mahmud, M.",
@@ -75,6 +61,21 @@
       "note": "",
       "citations": 0,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=klpg31MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=klpg31MAAAAJ:d1gkVwhDpl0C"
+    },
+    {
+      "id": "triangular-obstacle-wavy-cavity-low-pr",
+      "type": "presentation",
+      "authors": "Hossain, M. A., Hossain, M. S., Uddin, M., Mahfuz, M., Imran, M. M. H., & Adnan, M. I.",
+      "corresponding": false,
+      "year": "2026",
+      "title": "Effect of triangular-obstacle aspect ratio on low-Prandtl-number natural convection in a wavy-bottom cavity",
+      "venue": "10th BSME International Conference on Thermo-Fluid Engineering (BSME ICTFE 2026)",
+      "details": "BUET, Dhaka, Bangladesh, 19–21 December 2026. Paper ID 258",
+      "doi": "",
+      "url": "",
+      "note": "",
+      "citations": 0,
+      "talk": "Presented"
     },
     {
       "id": "cecp-pinn-corner-heat-flux",

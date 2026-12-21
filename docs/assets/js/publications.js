@@ -3,9 +3,9 @@
 (function () {
   const TYPES = [
     { key: "journal", label: "Journal Articles", prefix: "J", published: true },
-    { key: "conference", label: "Conference Proceedings", prefix: "C", published: true },
+    { key: "conference", label: "Conference Papers", prefix: "C", published: true },
     { key: "chapter", label: "Book Chapters", prefix: "B", published: true },
-    { key: "presentation", label: "Conference Presentations", prefix: "T", published: false },
+    { key: "presentation", label: "Conference Abstracts and Presentations", prefix: "T", published: false },
     { key: "review", label: "Manuscripts Under Review", prefix: "U", published: false },
     { key: "preprint", label: "Preprints", prefix: "P", published: false },
   ];
