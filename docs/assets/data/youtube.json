@@ -5,27 +5,34 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-20T09:19:53Z",
+  "updated": "2026-12-21T10:29:51Z",
   "videos": [
+    {
+      "id": "29GLb9dQXSc",
+      "title": "Why Heated Fluid Stays Still Until a Critical Point (Rayleigh–Bénard Convection)",
+      "published": "2026-12-20T14:00:35+00:00",
+      "views": 15,
+      "short": false
+    },
     {
       "id": "vWTxLKzdHDc",
       "title": "Warm AIR vs warm WATER: which rises harder? #physics  #fluiddynamics #mathematics",
       "published": "2026-12-19T12:51:52+00:00",
-      "views": 515,
+      "views": 867,
       "short": true
     },
     {
       "id": "RVC4nrqz0bs",
       "title": "This air moves with NO fan 🤯 #physics",
       "published": "2026-12-17T16:02:21+00:00",
-      "views": 1170,
+      "views": 1171,
       "short": true
     },
     {
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 97,
+      "views": 100,
       "short": false
     },
     {
@@ -46,14 +53,14 @@
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1253,
+      "views": 1255,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 166,
+      "views": 169,
       "short": false
     },
     {
@@ -74,7 +81,7 @@
       "id": "9l3MJCeZi9s",
       "title": "The $1,000,000 Spiral: Riemann Hypothesis in 40 Seconds #RiemannHypothesis #Math #manim",
       "published": "2026-11-25T06:03:01+00:00",
-      "views": 666,
+      "views": 667,
       "short": true
     },
     {
@@ -88,7 +95,7 @@
       "id": "1rXZo6l7PLU",
       "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
       "published": "2026-11-23T11:12:55+00:00",
-      "views": 182,
+      "views": 188,
       "short": false
     },
     {
@@ -102,14 +109,7 @@
       "id": "CqIEJYAz71w",
       "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
       "published": "2026-03-17T19:31:50+00:00",
-      "views": 1576,
-      "short": true
-    },
-    {
-      "id": "F0VfLNBV1bw",
-      "title": "ESP32-S3 Graph Calculator on SH1106 OLED (MicroPython)",
-      "published": "2025-12-27T12:59:32+00:00",
-      "views": 1408,
+      "views": 1581,
       "short": true
     }
   ]
