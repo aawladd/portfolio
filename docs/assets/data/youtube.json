@@ -5,20 +5,27 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-21T10:29:51Z",
+  "updated": "2026-12-22T10:09:13Z",
   "videos": [
+    {
+      "id": "KfX4y3ZUSR0",
+      "title": "This oil WAITS… then suddenly rolls 🌀 #physics #fluiddynamics  #science",
+      "published": "2026-12-22T07:52:30+00:00",
+      "views": 23,
+      "short": true
+    },
     {
       "id": "29GLb9dQXSc",
       "title": "Why Heated Fluid Stays Still Until a Critical Point (Rayleigh–Bénard Convection)",
       "published": "2026-12-20T14:00:35+00:00",
-      "views": 15,
+      "views": 30,
       "short": false
     },
     {
       "id": "vWTxLKzdHDc",
       "title": "Warm AIR vs warm WATER: which rises harder? #physics  #fluiddynamics #mathematics",
       "published": "2026-12-19T12:51:52+00:00",
-      "views": 867,
+      "views": 878,
       "short": true
     },
     {
@@ -46,28 +53,28 @@
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 263,
+      "views": 264,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1255,
+      "views": 1259,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 169,
+      "views": 173,
       "short": false
     },
     {
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1287,
+      "views": 1288,
       "short": true
     },
     {
@@ -95,7 +102,7 @@
       "id": "1rXZo6l7PLU",
       "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
       "published": "2026-11-23T11:12:55+00:00",
-      "views": 188,
+      "views": 192,
       "short": false
     },
     {
@@ -103,13 +110,6 @@
       "title": "Fourier Series: Spinning Circles Can Draw Anything",
       "published": "2026-11-23T07:34:29+00:00",
       "views": 313,
-      "short": true
-    },
-    {
-      "id": "CqIEJYAz71w",
-      "title": "Checking PWM Signal with FNIRSI DSO-TC4 | 50Hz Servo Tester #Shorts #fnirsi #pwm",
-      "published": "2026-03-17T19:31:50+00:00",
-      "views": 1581,
       "short": true
     }
   ]
