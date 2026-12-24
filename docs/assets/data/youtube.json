@@ -5,20 +5,20 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-23T09:55:44Z",
+  "updated": "2026-12-24T10:17:57Z",
   "videos": [
     {
       "id": "KfX4y3ZUSR0",
       "title": "This oil WAITS… then suddenly rolls 🌀 #physics #fluiddynamics  #science",
       "published": "2026-12-22T07:52:30+00:00",
-      "views": 590,
+      "views": 778,
       "short": true
     },
     {
       "id": "29GLb9dQXSc",
       "title": "Why Heated Fluid Stays Still Until a Critical Point (Rayleigh–Bénard Convection)",
       "published": "2026-12-20T14:00:35+00:00",
-      "views": 30,
+      "views": 31,
       "short": false
     },
     {
@@ -32,7 +32,7 @@
       "id": "RVC4nrqz0bs",
       "title": "This air moves with NO fan 🤯 #physics",
       "published": "2026-12-17T16:02:21+00:00",
-      "views": 1171,
+      "views": 1174,
       "short": true
     },
     {
@@ -53,21 +53,21 @@
       "id": "pPdMd27CAk8",
       "title": "Eigenvalues and Eigenvectors, Explained Over Coffee",
       "published": "2026-12-08T05:43:44+00:00",
-      "views": 265,
+      "views": 266,
       "short": false
     },
     {
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1259,
+      "views": 1260,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 181,
+      "views": 186,
       "short": false
     },
     {
