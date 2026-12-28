@@ -5,8 +5,22 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-27T10:14:07Z",
+  "updated": "2026-12-28T11:25:26Z",
   "videos": [
+    {
+      "id": "TN-nmO4xjCY",
+      "title": "Water rolls at 0.12 °C. Air needs 16 °C. Why? #physics",
+      "published": "2026-12-27T14:45:10+00:00",
+      "views": 96,
+      "short": true
+    },
+    {
+      "id": "HJcQMEdpKBg",
+      "title": "Why Does Moving Water Cool Things Faster? (Heat Transfer, Visually)",
+      "published": "2026-12-27T14:33:44+00:00",
+      "views": 18,
+      "short": false
+    },
     {
       "id": "KfX4y3ZUSR0",
       "title": "This oil WAITS… then suddenly rolls 🌀 #physics #fluiddynamics  #science",
@@ -18,7 +32,7 @@
       "id": "29GLb9dQXSc",
       "title": "Why Heated Fluid Stays Still Until a Critical Point (Rayleigh–Bénard Convection)",
       "published": "2026-12-20T14:00:35+00:00",
-      "views": 32,
+      "views": 34,
       "short": false
     },
     {
@@ -67,7 +81,7 @@
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 190,
+      "views": 192,
       "short": false
     },
     {
@@ -97,20 +111,6 @@
       "published": "2026-11-25T05:59:40+00:00",
       "views": 40,
       "short": false
-    },
-    {
-      "id": "1rXZo6l7PLU",
-      "title": "Pure vs Applied Math: An Animated Battle of Big Ideas",
-      "published": "2026-11-23T11:12:55+00:00",
-      "views": 197,
-      "short": false
-    },
-    {
-      "id": "GyWR0cLjyJM",
-      "title": "Fourier Series: Spinning Circles Can Draw Anything",
-      "published": "2026-11-23T07:34:29+00:00",
-      "views": 313,
-      "short": true
     }
   ]
 }
