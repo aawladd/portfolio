@@ -5,20 +5,20 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-28T11:25:26Z",
+  "updated": "2026-12-29T10:55:08Z",
   "videos": [
     {
       "id": "TN-nmO4xjCY",
       "title": "Water rolls at 0.12 °C. Air needs 16 °C. Why? #physics",
       "published": "2026-12-27T14:45:10+00:00",
-      "views": 96,
+      "views": 130,
       "short": true
     },
     {
       "id": "HJcQMEdpKBg",
       "title": "Why Does Moving Water Cool Things Faster? (Heat Transfer, Visually)",
       "published": "2026-12-27T14:33:44+00:00",
-      "views": 18,
+      "views": 53,
       "short": false
     },
     {
@@ -74,14 +74,14 @@
       "id": "YfeydBB8P_Q",
       "title": "This AI Never Saw the Pressure... and Drew It Anyway (PINN)",
       "published": "2026-11-27T18:27:04+00:00",
-      "views": 1264,
+      "views": 1265,
       "short": true
     },
     {
       "id": "A_h-BeVI8LE",
       "title": "Physics-Informed Neural Networks for Fluid Dynamics (PINN + Navier-Stokes)",
       "published": "2026-11-27T18:25:11+00:00",
-      "views": 192,
+      "views": 196,
       "short": false
     },
     {
