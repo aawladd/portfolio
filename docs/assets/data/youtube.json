@@ -5,20 +5,20 @@
     "url": "https://www.youtube.com/@FunctionalValue"
   },
   "source": "rss",
-  "updated": "2026-12-30T10:41:44Z",
+  "updated": "2026-12-31T10:50:04Z",
   "videos": [
     {
       "id": "TN-nmO4xjCY",
       "title": "Water rolls at 0.12 °C. Air needs 16 °C. Why? #physics",
       "published": "2026-12-27T14:45:10+00:00",
-      "views": 131,
+      "views": 130,
       "short": true
     },
     {
       "id": "HJcQMEdpKBg",
       "title": "Why Does Moving Water Cool Things Faster? (Heat Transfer, Visually)",
       "published": "2026-12-27T14:33:44+00:00",
-      "views": 55,
+      "views": 60,
       "short": false
     },
     {
@@ -53,7 +53,7 @@
       "id": "Z0G9hvufb5g",
       "title": "Why Does Hot Fluid Rise? (Buoyancy & Convection, Visually)",
       "published": "2026-12-13T14:00:17+00:00",
-      "views": 101,
+      "views": 104,
       "short": false
     },
     {
@@ -88,7 +88,7 @@
       "id": "zaGy_BKIcbE",
       "title": "Can AI Predict a Spring? Plain AI vs Physics-Informed AI",
       "published": "2026-11-26T11:55:11+00:00",
-      "views": 1289,
+      "views": 1290,
       "short": true
     },
     {
